@@ -1,0 +1,35 @@
+/* === ESTILOS GENERALES Y PALETA DE COLORES === */
+:root {
+    --color-cafe-oscuro: #3e2723;
+    --color-cafe-medio: #5d4037;
+    --color-acento: #8d4925;
+    --color-acento-hover: #70391b;
+    --color-fondo: #f6f4f0;
+    --color-blanco: #ffffff;
+    --color-borde: #ded8d0;
+    --color-texto: #2c2c2c;
+    --color-texto-suave: #666666;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+a {
+    color: var(--color-acento);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}

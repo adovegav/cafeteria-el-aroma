@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventas - Cafetería El Aroma</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor-panel">
+        <aside class="barra-lateral">
+            <div class="marca-sistema">
+                <h2>Cafetería El Aroma</h2>
+                <span>Control de Inventario</span>
+            </div>
+
+            <nav class="menu-navegacion">
+                <a href="dashboard.html" class="enlace-menu">Panel principal</a>
+                <a href="productos.html" class="enlace-menu">Productos</a>
+                <a href="registrar-producto.html" class="enlace-menu">Registrar producto</a>
+                <a href="ventas.html" class="enlace-menu activo">Ventas</a>
+                <a href="registrar-venta.html" class="enlace-menu">Registrar venta</a>
+            </nav>
+
+            <div class="pie-barra-lateral">
+                <span class="usuario-activo">Usuario: cajero.principal</span>
+                <a href="index.html" class="enlace-salir">Cerrar sesión</a>
+            </div>
+        </aside>
+
+        <main class="contenido-principal">
+            <header class="encabezado-pagina">
+                <div>
+                    <h1>Historial de Ventas</h1>
+                    <p class="subtitulo-pagina">Registro de pedidos asociados a productos del catálogo</p>
+                </div>
+                <a href="registrar-venta.html" class="boton-primario">Registrar nueva venta</a>
+            </header>
+
+            <section class="contenedor-tabla">
+                <table class="tabla-registros">
+                    <thead>
+                        <tr>
+                            <th>N° Venta</th>
+                            <th>Fecha y hora</th>
+                            <th>Cliente / Mesa</th>
+                            <th>Producto vendido</th>
+                            <th>Cantidad</th>
+                            <th>Precio unit.</th>
+                            <th>Total</th>
+                            <th>Pago</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>VTA-101</td>
+                            <td>29/11/2026 08:35</td>
+                            <td>Carlos Mendoza</td>
+                            <td>Café Espresso Doble</td>
+                            <td>2</td>
+                            <td>Bs. 15,00</td>
+                            <td><strong>Bs. 30,00</strong></td>
+                            <td>Efectivo</td>
+                        </tr>
+                        <tr>
+                            <td>VTA-102</td>
+                            <td>29/11/2026 09:10</td>
+                            <td>Mesa 3</td>
+                            <td>Cappuccino Clásico</td>
+                            <td>3</td>
+                            <td>Bs. 20,00</td>
+                            <td><strong>Bs. 60,00</strong></td>
+                            <td>QR Simple</td>
+                        </tr>
+                        <tr>
+                            <td>VTA-103</td>
+                            <td>29/11/2026 10:05</td>
+                            <td>Lucía Paredes</td>
+                            <td>Torta de Chocolate</td>
+                            <td>2</td>
+                            <td>Bs. 25,00</td>
+                            <td><strong>Bs. 50,00</strong></td>
+                            <td>Tarjeta</td>
+                        </tr>
+                        <tr>
+                            <td>VTA-104</td>
+                            <td>29/11/2026 11:20</td>
+                            <td>Mateo Quispe</td>
+                            <td>Sándwich de Pollo</td>
+                            <td>1</td>
+                            <td>Bs. 28,00</td>
+                            <td><strong>Bs. 28,00</strong></td>
+                            <td>Efectivo</td>
+                        </tr>
+                        <tr>
+                            <td>VTA-105</td>
+                            <td>29/11/2026 14:15</td>
+                            <td>Mesa 1</td>
+                            <td>Café Latte Vainilla</td>
+                            <td>2</td>
+                            <td>Bs. 22,00</td>
+                            <td><strong>Bs. 44,00</strong></td>
+                            <td>QR Simple</td>
+                        </tr>
+                        <tr>
+                            <td>VTA-106</td>
+                            <td>29/11/2026 15:40</td>
+                            <td>Sofía Vargas</td>
+                            <td>Empanada de Queso</td>
+                            <td>4</td>
+                            <td>Bs. 12,00</td>
+                            <td><strong>Bs. 48,00</strong></td>
+                            <td>Efectivo</td>
+                        </tr>
+                        <tr>
+                            <td>VTA-107</td>
+                            <td>29/11/2026 16:50</td>
+                            <td>Diego Morales</td>
+                            <td>Mocaccino Artesanal</td>
+                            <td>2</td>
+                            <td>Bs. 24,00</td>
+                            <td><strong>Bs. 48,00</strong></td>
+                            <td>QR Simple</td>
+                        </tr>
+                        <tr>
+                            <td>VTA-108</td>
+                            <td>29/11/2026 18:10</td>
+                            <td>Valeria Rojas</td>
+                            <td>Jugo de Naranja Natural</td>
+                            <td>3</td>
+                            <td>Bs. 16,00</td>
+                            <td><strong>Bs. 48,00</strong></td>
+                            <td>Tarjeta</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

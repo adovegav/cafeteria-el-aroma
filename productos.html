@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - Cafetería El Aroma</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body data-pagina="productos">
+    <div class="contenedor-panel">
+        <aside class="barra-lateral">
+            <div class="marca-sistema">
+                <h2>Cafetería El Aroma</h2>
+                <span>Control de Inventario</span>
+            </div>
+
+            <nav class="menu-navegacion">
+                <a href="dashboard.html" class="enlace-menu">Panel principal</a>
+                <a href="productos.html" class="enlace-menu activo">Productos</a>
+                <a href="registrar-producto.html" class="enlace-menu">Registrar producto</a>
+                <a href="ventas.html" class="enlace-menu">Ventas</a>
+                <a href="registrar-venta.html" class="enlace-menu">Registrar venta</a>
+            </nav>
+
+            <div class="pie-barra-lateral">
+                <span class="usuario-activo">Usuario: cajero.principal</span>
+                <a href="index.html" class="enlace-salir">Cerrar sesión</a>
+            </div>
+        </aside>
+
+        <main class="contenido-principal">
+            <header class="encabezado-pagina">
+                <div>
+                    <h1>Inventario de Productos</h1>
+                    <p class="subtitulo-pagina">Catálogo actual disponible en tienda y almacén</p>
+                </div>
+                <a href="registrar-producto.html" class="boton-primario">Registrar nuevo producto</a>
+            </header>
+
+            <section class="contenedor-tabla">
+                <table class="tabla-registros">
+                    <thead>
+                        <tr>
+                            <th>Código</th>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Precio unitario</th>
+                            <th>Stock</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CAF-001</td>
+                            <td>Café Espresso Doble</td>
+                            <td>Bebidas calientes</td>
+                            <td>Bs. 15,00</td>
+                            <td>35</td>
+                            <td><span class="etiqueta-estado estado-disponible">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <td>CAF-002</td>
+                            <td>Cappuccino Clásico</td>
+                            <td>Bebidas calientes</td>
+                            <td>Bs. 20,00</td>
+                            <td>28</td>
+                            <td><span class="etiqueta-estado estado-disponible">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <td>CAF-003</td>
+                            <td>Café Latte Vainilla</td>
+                            <td>Bebidas calientes</td>
+                            <td>Bs. 22,00</td>
+                            <td>24</td>
+                            <td><span class="etiqueta-estado estado-disponible">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <td>CAF-004</td>
+                            <td>Mocaccino Artesanal</td>
+                            <td>Bebidas calientes</td>
+                            <td>Bs. 24,00</td>
+                            <td>18</td>
+                            <td><span class="etiqueta-estado estado-disponible">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <td>REP-001</td>
+                            <td>Torta de Chocolate</td>
+                            <td>Repostería</td>
+                            <td>Bs. 25,00</td>
+                            <td>6</td>
+                            <td><span class="etiqueta-estado estado-bajo">Stock bajo</span></td>
+                        </tr>
+                        <tr>
+                            <td>SAL-001</td>
+                            <td>Empanada de Queso</td>
+                            <td>Salados</td>
+                            <td>Bs. 12,00</td>
+                            <td>8</td>
+                            <td><span class="etiqueta-estado estado-bajo">Stock bajo</span></td>
+                        </tr>
+                        <tr>
+                            <td>SAL-002</td>
+                            <td>Sándwich de Pollo</td>
+                            <td>Salados</td>
+                            <td>Bs. 28,00</td>
+                            <td>14</td>
+                            <td><span class="etiqueta-estado estado-disponible">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <td>BEB-001</td>
+                            <td>Jugo de Naranja Natural</td>
+                            <td>Bebidas frías</td>
+                            <td>Bs. 16,00</td>
+                            <td>20</td>
+                            <td><span class="etiqueta-estado estado-disponible">Disponible</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

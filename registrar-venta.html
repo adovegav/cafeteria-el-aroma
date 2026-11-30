@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Venta - Cafetería El Aroma</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body data-pagina="registrar-venta">
+    <div class="contenedor-panel">
+        <aside class="barra-lateral">
+            <div class="marca-sistema">
+                <h2>Cafetería El Aroma</h2>
+                <span>Control de Inventario</span>
+            </div>
+
+            <nav class="menu-navegacion">
+                <a href="dashboard.html" class="enlace-menu">Panel principal</a>
+                <a href="productos.html" class="enlace-menu">Productos</a>
+                <a href="registrar-producto.html" class="enlace-menu">Registrar producto</a>
+                <a href="ventas.html" class="enlace-menu">Ventas</a>
+                <a href="registrar-venta.html" class="enlace-menu activo">Registrar venta</a>
+            </nav>
+
+            <div class="pie-barra-lateral">
+                <span class="usuario-activo">Usuario: cajero.principal</span>
+                <a href="index.html" class="enlace-salir">Cerrar sesión</a>
+            </div>
+        </aside>
+
+        <main class="contenido-principal">
+            <header class="encabezado-pagina">
+                <div>
+                    <h1>Registrar Venta</h1>
+                    <p class="subtitulo-pagina">Cargar un nuevo pedido seleccionando un producto del catálogo</p>
+                </div>
+                <a href="ventas.html" class="boton-secundario">Volver a ventas</a>
+            </header>
+
+            <section class="tarjeta-formulario">
+                <form id="form-venta" action="ventas.html" method="get">
+                    <p id="mensaje-formulario" class="mensaje-error" hidden></p>
+                    <div class="fila-formulario">
+                        <div class="grupo-formulario">
+                            <label for="cliente">Cliente o mesa</label>
+                            <input type="text" id="cliente" name="cliente" placeholder="Ej. Mesa 4 o Ana Torres" required>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="fecha">Fecha de venta</label>
+                            <input type="date" id="fecha" name="fecha" value="2026-11-29" required>
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="producto">Producto</label>
+                        <select id="producto" name="producto" required>
+                            <option value="">Selecciona un producto del inventario</option>
+                            <option value="CAF-001">Café Espresso Doble — Bs. 15,00</option>
+                            <option value="CAF-002">Cappuccino Clásico — Bs. 20,00</option>
+                            <option value="CAF-003">Café Latte Vainilla — Bs. 22,00</option>
+                            <option value="CAF-004">Mocaccino Artesanal — Bs. 24,00</option>
+                            <option value="REP-001">Torta de Chocolate — Bs. 25,00</option>
+                            <option value="SAL-001">Empanada de Queso — Bs. 12,00</option>
+                            <option value="SAL-002">Sándwich de Pollo — Bs. 28,00</option>
+                            <option value="BEB-001">Jugo de Naranja Natural — Bs. 16,00</option>
+                        </select>
+                    </div>
+
+                    <div class="fila-formulario">
+                        <div class="grupo-formulario">
+                            <label for="cantidad">Cantidad</label>
+                            <input type="number" id="cantidad" name="cantidad" min="1" step="1" value="1" required>
+                        </div>
+
+                        <div class="grupo-formulario">
+                            <label for="metodo-pago">Método de pago</label>
+                            <select id="metodo-pago" name="metodo_pago" required>
+                                <option value="">Selecciona un método</option>
+                                <option value="efectivo">Efectivo</option>
+                                <option value="qr">QR Simple</option>
+                                <option value="tarjeta">Tarjeta de débito/crédito</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grupo-formulario">
+                        <label for="observaciones">Observaciones</label>
+                        <textarea id="observaciones" name="observaciones" rows="3" placeholder="Ej. Sin azúcar, para llevar, con leche deslactosada..."></textarea>
+                    </div>
+
+                    <p id="resumen-total" class="resumen-calculo">Total estimado: Bs. 0,00</p>
+
+                    <div class="acciones-formulario">
+                        <button type="submit" class="boton-primario">Registrar venta</button>
+                        <a href="ventas.html" class="boton-secundario">Cancelar</a>
+                    </div>
+                </form>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Panel Principal - Cafetería El Aroma</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
 </head>
-<body>
+<body data-pagina="dashboard">
     <div class="contenedor-panel">
         <aside class="barra-lateral">
             <div class="marca-sistema">
@@ -40,25 +41,25 @@
             <section class="rejilla-metricas">
                 <article class="tarjeta-metrica">
                     <span class="etiqueta-metrica">Ventas del día</span>
-                    <strong class="valor-metrica">Bs. 1.240,00</strong>
-                    <span class="detalle-metrica">18 pedidos registrados</span>
+                    <strong class="valor-metrica" data-metrica="ventas-total">Bs. 356,00</strong>
+                    <span class="detalle-metrica" data-metrica="ventas-detalle">8 pedidos registrados</span>
                 </article>
 
                 <article class="tarjeta-metrica">
                     <span class="etiqueta-metrica">Productos en catálogo</span>
-                    <strong class="valor-metrica">8</strong>
+                    <strong class="valor-metrica" data-metrica="productos-total">8</strong>
                     <span class="detalle-metrica">Disponibles para venta</span>
                 </article>
 
                 <article class="tarjeta-metrica">
                     <span class="etiqueta-metrica">Unidades vendidas hoy</span>
-                    <strong class="valor-metrica">47</strong>
+                    <strong class="valor-metrica" data-metrica="unidades-total">19</strong>
                     <span class="detalle-metrica">Cafés y repostería</span>
                 </article>
 
                 <article class="tarjeta-metrica tarjeta-alerta">
                     <span class="etiqueta-metrica">Stock bajo</span>
-                    <strong class="valor-metrica">2</strong>
+                    <strong class="valor-metrica" data-metrica="stock-bajo">2</strong>
                     <span class="detalle-metrica">Productos por reponer</span>
                 </article>
             </section>
@@ -88,7 +89,7 @@
             <section class="seccion-bloque">
                 <h2 class="titulo-seccion">Avisos del turno</h2>
                 <div class="caja-aviso">
-                    <p><strong>Reposición sugerida:</strong> Torta de Chocolate (6 porciones restantes) y Empanada de Queso (8 unidades restantes).</p>
+                    <p data-aviso-stock><strong>Reposición sugerida:</strong> Torta de Chocolate (6 unidades restantes), Empanada de Queso (8 unidades restantes).</p>
                     <p><strong>Turno actual:</strong> Caja abierta desde las 08:00 con fondo inicial de Bs. 200,00.</p>
                 </div>
             </section>

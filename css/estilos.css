@@ -352,6 +352,80 @@ a:hover {
     margin-top: 8px;
 }
 
+/* === TABLAS DE REGISTROS === */
+.contenedor-tabla {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.tabla-registros {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tabla-registros th,
+.tabla-registros td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.tabla-registros thead th {
+    background-color: #efebe6;
+    color: var(--color-cafe-oscuro);
+    font-weight: 600;
+}
+
+.tabla-registros tbody tr:hover {
+    background-color: #faf8f5;
+}
+
+.tabla-registros tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.etiqueta-estado {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.estado-disponible {
+    background-color: #e6f2e6;
+    color: #265c29;
+}
+
+.estado-bajo {
+    background-color: #fbeae2;
+    color: #8d3214;
+}
+
+/* === FORMULARIOS DE REGISTRO === */
+.tarjeta-formulario {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 5px;
+    padding: 24px 28px;
+    max-width: 720px;
+}
+
+.fila-formulario {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.acciones-formulario {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
 @media (max-width: 960px) {
     .rejilla-metricas,
     .rejilla-accesos {

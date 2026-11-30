@@ -33,3 +33,343 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
+/* === BOTONES Y FORMULARIOS COMPARTIDOS === */
+.boton-primario {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--color-blanco);
+    border: none;
+    border-radius: 4px;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+}
+
+.boton-primario:hover {
+    background-color: var(--color-acento-hover);
+    text-decoration: none;
+}
+
+.boton-secundario {
+    display: inline-block;
+    background-color: var(--color-blanco);
+    color: var(--color-cafe-oscuro);
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    padding: 9px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+}
+
+.boton-secundario:hover {
+    background-color: var(--color-fondo);
+    text-decoration: none;
+}
+
+.boton-ancho {
+    width: 100%;
+}
+
+.grupo-formulario {
+    margin-bottom: 16px;
+}
+
+.grupo-formulario label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--color-cafe-oscuro);
+}
+
+.grupo-formulario input,
+.grupo-formulario select,
+.grupo-formulario textarea {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+    color: var(--color-texto);
+    background-color: var(--color-blanco);
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus,
+.grupo-formulario textarea:focus {
+    outline: none;
+    border-color: var(--color-acento);
+}
+
+/* === PAGINA DE LOGIN === */
+.pagina-login {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: var(--color-fondo);
+}
+
+.contenedor-login {
+    width: 100%;
+    max-width: 390px;
+}
+
+.tarjeta-login {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-top: 4px solid var(--color-cafe-oscuro);
+    border-radius: 6px;
+    padding: 32px 28px;
+}
+
+.encabezado-login {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.encabezado-login h1 {
+    font-size: 22px;
+    color: var(--color-cafe-oscuro);
+    margin-bottom: 4px;
+}
+
+.encabezado-login p {
+    font-size: 14px;
+    color: var(--color-texto-suave);
+}
+
+.nota-login {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--color-texto-suave);
+}
+
+/* === ESTRUCTURA DEL PANEL Y BARRA LATERAL === */
+.contenedor-panel {
+    display: flex;
+    min-height: 100vh;
+}
+
+.barra-lateral {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: var(--color-cafe-oscuro);
+    color: var(--color-blanco);
+    display: flex;
+    flex-direction: column;
+    padding: 24px 16px;
+}
+
+.marca-sistema {
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.marca-sistema h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-blanco);
+    margin-bottom: 2px;
+}
+
+.marca-sistema span {
+    font-size: 12px;
+    color: #d7ccc8;
+}
+
+.menu-navegacion {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.enlace-menu {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 4px;
+    color: #efebe9;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.enlace-menu:hover {
+    background-color: var(--color-cafe-medio);
+    text-decoration: none;
+}
+
+.enlace-menu.activo {
+    background-color: var(--color-acento);
+    color: var(--color-blanco);
+    font-weight: 600;
+}
+
+.pie-barra-lateral {
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.usuario-activo {
+    font-size: 12px;
+    color: #d7ccc8;
+}
+
+.enlace-salir {
+    color: #ffccbc;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contenido-principal {
+    flex: 1;
+    padding: 28px 32px;
+}
+
+.encabezado-pagina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 26px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--color-borde);
+}
+
+.encabezado-pagina h1 {
+    font-size: 24px;
+    color: var(--color-cafe-oscuro);
+}
+
+.subtitulo-pagina {
+    font-size: 14px;
+    color: var(--color-texto-suave);
+    margin-top: 2px;
+}
+
+/* === TARJETAS DEL DASHBOARD Y ACCESOS RAPIDOS === */
+.rejilla-metricas {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.tarjeta-metrica {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-left: 4px solid var(--color-cafe-oscuro);
+    border-radius: 5px;
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.tarjeta-alerta {
+    border-left-color: var(--color-acento);
+}
+
+.etiqueta-metrica {
+    font-size: 13px;
+    color: var(--color-texto-suave);
+    font-weight: 600;
+}
+
+.valor-metrica {
+    font-size: 24px;
+    color: var(--color-cafe-oscuro);
+}
+
+.detalle-metrica {
+    font-size: 12px;
+    color: var(--color-texto-suave);
+}
+
+.seccion-bloque {
+    margin-bottom: 28px;
+}
+
+.titulo-seccion {
+    font-size: 17px;
+    color: var(--color-cafe-oscuro);
+    margin-bottom: 14px;
+}
+
+.rejilla-accesos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(180px, 1fr));
+    gap: 16px;
+}
+
+.tarjeta-acceso {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 5px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    color: var(--color-texto);
+}
+
+.tarjeta-acceso strong {
+    color: var(--color-acento);
+    font-size: 15px;
+}
+
+.tarjeta-acceso span {
+    font-size: 13px;
+    color: var(--color-texto-suave);
+}
+
+.tarjeta-acceso:hover {
+    border-color: var(--color-acento);
+    text-decoration: none;
+}
+
+.caja-aviso {
+    background-color: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 5px;
+    padding: 16px 20px;
+    font-size: 14px;
+}
+
+.caja-aviso p + p {
+    margin-top: 8px;
+}
+
+@media (max-width: 960px) {
+    .rejilla-metricas,
+    .rejilla-accesos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .contenedor-panel {
+        flex-direction: column;
+    }
+
+    .barra-lateral {
+        width: 100%;
+    }
+
+    .rejilla-metricas,
+    .rejilla-accesos {
+        grid-template-columns: 1fr;
+    }
+}

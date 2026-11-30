@@ -443,7 +443,21 @@ a:hover {
     }
 
     .rejilla-metricas,
-    .rejilla-accesos {
+    .rejilla-accesos,
+    .fila-formulario {
         grid-template-columns: 1fr;
+    }
+
+    .contenido-principal {
+        padding: 20px 16px;
+    }
+
+    .encabezado-pagina {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tarjeta-formulario {
+        padding: 20px 18px;
     }
 }

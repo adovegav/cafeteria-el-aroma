@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar sesión - Cafetería El Aroma</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="pagina-login">
+    <main class="contenedor-login">
+        <section class="tarjeta-login">
+            <div class="encabezado-login">
+                <h1>Cafetería El Aroma</h1>
+                <p>Sistema de Inventario y Ventas</p>
+            </div>
+
+            <form action="dashboard.html" method="get" class="formulario-login">
+                <div class="grupo-formulario">
+                    <label for="usuario">Usuario</label>
+                    <input type="text" id="usuario" name="usuario" placeholder="Ej. cajero.principal" required>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="clave">Contraseña</label>
+                    <input type="password" id="clave" name="clave" placeholder="Ingresa tu contraseña" required>
+                </div>
+
+                <button type="submit" class="boton-primario boton-ancho">Ingresar al sistema</button>
+            </form>
+
+            <p class="nota-login">Acceso exclusivo para personal autorizado de caja y almacén.</p>
+        </section>
+    </main>
+</body>
+</html>

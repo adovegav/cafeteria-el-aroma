@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registrar Producto - Cafetería El Aroma</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
 </head>
-<body>
+<body data-pagina="registrar-producto">
     <div class="contenedor-panel">
         <aside class="barra-lateral">
             <div class="marca-sistema">
@@ -38,7 +39,8 @@
             </header>
 
             <section class="tarjeta-formulario">
-                <form action="productos.html" method="get" onsubmit="alert('Producto registrado correctamente.');">
+                <form id="form-producto" action="productos.html" method="get">
+                    <p id="mensaje-formulario" class="mensaje-error" hidden></p>
                     <div class="fila-formulario">
                         <div class="grupo-formulario">
                             <label for="codigo">Código</label>

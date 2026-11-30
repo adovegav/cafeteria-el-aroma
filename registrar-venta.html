@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registrar Venta - Cafetería El Aroma</title>
     <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/app.js" defer></script>
 </head>
-<body>
+<body data-pagina="registrar-venta">
     <div class="contenedor-panel">
         <aside class="barra-lateral">
             <div class="marca-sistema">
@@ -38,7 +39,8 @@
             </header>
 
             <section class="tarjeta-formulario">
-                <form action="ventas.html" method="get" onsubmit="alert('Venta registrada correctamente.');">
+                <form id="form-venta" action="ventas.html" method="get">
+                    <p id="mensaje-formulario" class="mensaje-error" hidden></p>
                     <div class="fila-formulario">
                         <div class="grupo-formulario">
                             <label for="cliente">Cliente o mesa</label>
@@ -87,6 +89,8 @@
                         <label for="observaciones">Observaciones</label>
                         <textarea id="observaciones" name="observaciones" rows="3" placeholder="Ej. Sin azúcar, para llevar, con leche deslactosada..."></textarea>
                     </div>
+
+                    <p id="resumen-total" class="resumen-calculo">Total estimado: Bs. 0,00</p>
 
                     <div class="acciones-formulario">
                         <button type="submit" class="boton-primario">Registrar venta</button>
